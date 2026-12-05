@@ -27,6 +27,7 @@ An academic Data Science project combining natural language processing, pretrain
 - [Deployment and privacy](#deployment-and-privacy)
 - [Limitations and future work](#limitations-and-future-work)
 - [Showcase status](#showcase-status)
+- [Technical Documentation](#technical-documentation)
 - [Author](#author)
 
 ## Project overview
@@ -279,6 +280,33 @@ This public showcase does not distribute the private source code, credentials, d
 | Genuine application screenshots | Planned |
 | Synthetic resume and sample PDF report | Planned |
 | Public runnable application or source-code release | Not provided |
+## Technical Documentation
+
+Detailed technical documentation is available in the following sections.
+
+| Documentation | Description |
+| --- | --- |
+| [System Architecture](docs/architecture.md) | Application layers, module responsibilities, data flow and deployment architecture |
+| [Technical Methodology](docs/methodology.md) | NLP algorithms, mathematical models, semantic similarity, scoring methodology and limitations |
+
+### Architecture Diagrams
+
+#### Overall System Architecture
+
+![System Architecture](assets/architecture/system_architecture.svg)
+
+#### NLP Skill Extraction Pipeline
+
+![NLP Pipeline](assets/architecture/nlp_pipeline.svg)
+
+#### Semantic Skill Matching Workflow
+
+![Semantic Matching](assets/architecture/semantic_matching.svg)
+
+The diagrams represent the logical architecture of the implemented
+application. The original application source code and cloud deployment
+are maintained separately in a private repository.
+
 
 ## Author
 
