@@ -126,7 +126,7 @@ The semantic component uses the pretrained `sentence-transformers/all-MiniLM-L6-
 Cosine similarity compares two nonzero vectors u and v:
 
 $$
-\operatorname{cos}(u,v)=\frac{u\cdot v}{\|u\|_2\|v\|_2}
+\cos(u,v)=\frac{u\cdot v}{\|u\|_2\|v\|_2}
 $$
 
 For missing requirements, the engine searches for a potentially related resume skill and applies a configurable similarity threshold (default 0.60). Related requirements remain missing for exact-match purposes. A related-skill score is not evidence of competence or interchangeability.
