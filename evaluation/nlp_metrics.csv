@@ -1,0 +1,4 @@
+dataset,cases,exact_cases,failed_cases,tp,fp,fn,precision,recall,f1,exact_case_accuracy
+Baseline development,25,22,3,56,3,0,0.9492,1.0,0.9739,0.88
+Enhanced development,25,25,0,56,0,0,1.0,1.0,1.0,1.0
+Independent validation,20,17,3,33,3,2,0.9167,0.9429,0.9296,0.85
