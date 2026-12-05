@@ -28,6 +28,7 @@ An academic Data Science project combining natural language processing, pretrain
 - [Limitations and future work](#limitations-and-future-work)
 - [Showcase status](#showcase-status)
 - [Technical Documentation](#technical-documentation)
+- [Experimental Results and Visualizations](#experimental-results-and-visualizations)
 - [Author](#author)
 
 ## Project overview
@@ -287,7 +288,9 @@ Detailed technical documentation is available in the following sections.
 | Documentation | Description |
 | --- | --- |
 | [System Architecture](docs/architecture.md) | Application layers, module responsibilities, data flow and deployment architecture |
-| [Technical Methodology](docs/methodology.md) | NLP algorithms, mathematical models, semantic similarity, scoring methodology and limitations |
+| [Technical Methodology](docs/methodology.md) | NLP algorithms, mathematical models, semantic similarity and scoring methodology |
+| [Experimental Evaluation](docs/evaluation.md) | NLP performance, semantic validation, confusion matrices, threshold analysis and experimental limitations |
+| [Software Testing and Performance](docs/testing.md) | Regression testing, acceptance verification, performance observations and reproducibility |
 
 ### Architecture Diagrams
 
@@ -306,6 +309,42 @@ Detailed technical documentation is available in the following sections.
 The diagrams represent the logical architecture of the implemented
 application. The original application source code and cloud deployment
 are maintained separately in a private repository.
+
+## Experimental Results and Visualizations
+
+### NLP Skill Extraction Performance
+
+![NLP Performance Comparison](assets/charts/nlp_performance_comparison.png)
+
+### NLP Extraction Outcome Counts
+
+![NLP Outcome Counts](assets/charts/nlp_outcome_counts.png)
+
+### Semantic Threshold Analysis
+
+![Semantic Threshold Comparison](assets/charts/semantic_threshold_comparison.png)
+
+### Semantic Confusion Matrices
+
+![Semantic Confusion Matrices](assets/charts/semantic_confusion_matrix.png)
+
+### Evaluation Data
+
+The following files contain aggregate experimental results
+derived from the application's recorded evaluation evidence.
+
+| Dataset | Format |
+| --- | --- |
+| [NLP Evaluation Metrics](evaluation/nlp_metrics.csv) | CSV |
+| [Semantic Evaluation Metrics](evaluation/semantic_metrics.csv) | CSV |
+| [Validation Summary](evaluation/validation_summary.json) | JSON |
+
+The reported results are based on small, manually authored
+development and validation datasets. They do not establish
+general hiring accuracy or verified candidate proficiency.
+
+For detailed experimental methodology and limitations, see
+[Experimental Evaluation](docs/evaluation.md).
 
 
 ## Author
