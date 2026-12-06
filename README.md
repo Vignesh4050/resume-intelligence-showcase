@@ -29,6 +29,8 @@ An academic Data Science project combining natural language processing, pretrain
 - [Showcase status](#showcase-status)
 - [Technical Documentation](#technical-documentation)
 - [Experimental Results and Visualizations](#experimental-results-and-visualizations)
+- [Application Demonstration](#application-demonstration)
+- [Sample Inputs and Reports](#sample-inputs-and-reports)
 - [Author](#author)
 
 ## Project overview
@@ -211,7 +213,7 @@ The 0.60 threshold improved recall and F1 in this small validation experiment wh
 
 Previously reported independent NLP error cases include coordinated negation (e.g., multiple skills following a negative phrase), ambiguous short skill names such as Go and R, and ordinary-language uses of React. These motivate stronger context rules and larger, diverse evaluation sets. NLP extraction and semantic pair classification are distinct tasks; their metrics should not be merged into a single application accuracy figure.
 
-**Evidence provenance:** The tables summarize the application's existing `baseline_evaluation_results.json`, `enhanced_evaluation_results.json` and `independent_evaluation_results.json` records. These records were inspected for this documentation; experiments were not rerun. Sanitized supporting evidence will be added to this showcase after review.
+**Evidence provenance:** The tables summarize the application's existing `baseline_evaluation_results.json`, `enhanced_evaluation_results.json` and `independent_evaluation_results.json` records. These records were inspected for this documentation; experiments were not rerun. Aggregate supporting evidence is available in the [evaluation directory](evaluation/validation_summary.json).
 
 ## Illustrative analysis
 
@@ -276,10 +278,10 @@ This public showcase does not distribute the private source code, credentials, d
 | --- | --- |
 | Application implementation | Completed in private project |
 | Technical README and conceptual architecture | Included in this showcase README |
-| Dedicated architecture and methodology documents | Planned |
-| Sanitized evaluation artifacts and charts | Planned |
-| Genuine application screenshots | Planned |
-| Synthetic resume and sample PDF report | Planned |
+| Dedicated architecture and methodology documents | Published |
+| Sanitized evaluation artifacts and charts | Published |
+| Genuine application screenshots | Published |
+| Synthetic resume and sample PDF report | Published |
 | Public runnable application or source-code release | Not provided |
 ## Technical Documentation
 
@@ -291,6 +293,7 @@ Detailed technical documentation is available in the following sections.
 | [Technical Methodology](docs/methodology.md) | NLP algorithms, mathematical models, semantic similarity and scoring methodology |
 | [Experimental Evaluation](docs/evaluation.md) | NLP performance, semantic validation, confusion matrices, threshold analysis and experimental limitations |
 | [Software Testing and Performance](docs/testing.md) | Regression testing, acceptance verification, performance observations and reproducibility |
+| [Application Demonstration](docs/demonstration.md) | Synthetic scenarios and observed results |
 
 ### Architecture Diagrams
 
@@ -345,6 +348,62 @@ general hiring accuracy or verified candidate proficiency.
 
 For detailed experimental methodology and limitations, see
 [Experimental Evaluation](docs/evaluation.md).
+
+
+
+## Application Demonstration
+
+The application was demonstrated using fictional resumes
+and controlled job requirements.
+
+### Analysis Dashboard
+
+![Analysis Overview](assets/screenshots/02_analysis_overview.png)
+
+### Semantic Skill Matching
+
+![Semantic Analysis](assets/screenshots/04_semantic_analysis.png)
+
+### Application Gallery
+
+| Component | Screenshot |
+| --- | --- |
+| Application Interface | [View](assets/screenshots/01_home.png) |
+| Analysis Overview | [View](assets/screenshots/02_analysis_overview.png) |
+| Skill Comparison | [View](assets/screenshots/03_skill_comparison.png) |
+| Semantic Analysis | [View](assets/screenshots/04_semantic_analysis.png) |
+| Resume Quality | [View](assets/screenshots/05_resume_quality.png) |
+| Learning Roadmap | [View](assets/screenshots/06_learning_roadmap.png) |
+| Model Performance | [View](assets/screenshots/07_model_performance.png) |
+| PDF Report Preview | [View](assets/screenshots/08_pdf_report.png) |
+
+### Observed Demonstration Results
+
+| Metric | Frontend | Backend |
+| --- | ---: | ---: |
+| Exact skill match | 60.00% | 33.33% |
+| Skill gap | 40.00% | 66.67% |
+| Related coverage | 20.00% | 66.67% |
+| Combined relevance | 80.00% | 100.00% |
+| Resume quality | 87/100 | 90/100 |
+| ATS-oriented checks | 8/9 | 8/9 |
+
+Combined relevance does not establish verified
+technical proficiency or employment probability.
+
+## Sample Inputs and Reports
+
+| Resource | Description |
+| --- | --- |
+| [Frontend Resume](samples/synthetic_resume.pdf) | Fictional resume |
+| [Frontend Job Description](samples/frontend_job_description.txt) | Synthetic requirements |
+| [Backend Resume](samples/synthetic_backend_resume.pdf) | Fictional resume |
+| [Backend Job Description](samples/backend_job_description.txt) | Custom requirements |
+| [Sample Analysis Report](samples/sample_analysis_report.pdf) | Application-generated PDF report |
+| [Demonstration Guide](docs/demonstration.md) | Methodology and observed results |
+
+All demonstration inputs are synthetic.
+The original application remains private.
 
 
 ## Author
