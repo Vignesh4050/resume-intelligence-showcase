@@ -66,6 +66,28 @@ Download the real report for each desired scenario directly from the application
 
 If the observed exact scores differ from the intended values, inspect the actual extracted skill lists before documenting the result. Record actual semantic coverage and quality values rather than replacing them with historical numbers. The public showcase is documentation and demonstration evidence, not a runnable release.
 
-## 5. Publication status
+## 5. Observed Demonstration Results
 
-The supplied input fixtures are available alongside this guide. Screenshots and application-generated reports should be linked from the main project README only after they have been captured, reviewed and uploaded. This guide does not assert that either scenario has already been executed.
+Both controlled demonstration scenarios were executed
+using fictional resumes and synthetic job requirements.
+
+| Metric | Frontend | Backend |
+| --- | ---: | ---: |
+| Exact match | 60.00% | 33.33% |
+| Skill gap | 40.00% | 66.67% |
+| Related skill coverage | 20.00% | 66.67% |
+| Combined relevance | 80.00% | 100.00% |
+| Resume quality | 87/100 | 90/100 |
+| ATS-oriented checks | 8/9 | 8/9 |
+
+The results demonstrate application functionality and
+are not population-level model performance estimates.
+
+## 6. Publication Status
+
+Application screenshots, synthetic inputs and an
+application-generated sample report are available
+through the [main project README](../README.md).
+
+The original application source code and cloud deployment
+remain private.
