@@ -1,0 +1,2 @@
+Frontend Developer
+Develop responsive websites. Required technical skills: HTML, CSS, JavaScript, React, Git.

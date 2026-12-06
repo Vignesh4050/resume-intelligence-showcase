@@ -1,0 +1,2 @@
+Backend Developer
+Required technical skills: Python, Django, MySQL.
